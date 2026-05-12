@@ -1,0 +1,129 @@
+.section {
+  padding: 5rem 1rem;
+  background-color: hsl(var(--section-alt));
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 7rem 2rem;
+  }
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.label {
+  color: hsl(var(--primary));
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 2.25rem;
+  }
+}
+
+.grid {
+  display: grid;
+  gap: 3rem;
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sectionIcon {
+  color: hsl(var(--primary));
+}
+
+.certList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.certCard {
+  background-color: hsl(var(--card));
+  border-radius: 0.5rem;
+  padding: 1rem;
+  border: 1px solid hsl(var(--border));
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.certDot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: hsl(var(--primary));
+  margin-top: 0.5rem;
+  flex-shrink: 0;
+}
+
+.certText {
+  font-size: 0.875rem;
+  color: hsl(var(--foreground));
+}
+
+.eduList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.eduCard {
+  background-color: hsl(var(--card));
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  border: 1px solid hsl(var(--border));
+}
+
+.eduDegree {
+  font-weight: 600;
+  color: hsl(var(--foreground));
+}
+
+.eduSchool {
+  font-size: 0.875rem;
+  color: hsl(var(--muted-foreground));
+  margin-top: 0.25rem;
+}
+
+.eduYear {
+  font-size: 0.75rem;
+  color: hsl(var(--primary));
+  font-weight: 500;
+}

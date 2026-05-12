@@ -1,0 +1,141 @@
+.section {
+  padding: 5rem 1rem;
+  background-color: hsl(var(--hero-bg));
+  color: hsl(var(--hero-foreground));
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 7rem 2rem;
+  }
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.label {
+  color: hsl(var(--primary));
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 2.25rem;
+  }
+}
+
+.content {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.contactCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: hsl(var(--hero-foreground) / 0.05);
+  border: 1px solid hsl(var(--hero-foreground) / 0.1);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s;
+}
+
+.contactCard:hover {
+  border-color: hsl(var(--primary) / 0.4);
+}
+
+.contactIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  background-color: hsl(var(--primary) / 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.contactCard:hover .contactIcon {
+  background-color: hsl(var(--primary) / 0.2);
+}
+
+.icon {
+  color: hsl(var(--primary));
+}
+
+.contactLabel {
+  font-size: 0.75rem;
+  color: hsl(var(--hero-foreground) / 0.5);
+  margin-bottom: 0.125rem;
+}
+
+.contactValue {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.socialCard {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background-color: hsl(var(--hero-foreground) / 0.05);
+  border: 1px solid hsl(var(--hero-foreground) / 0.1);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: hsl(var(--hero-foreground) / 0.6);
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: color 0.2s;
+}
+
+.socialLink:hover {
+  color: hsl(var(--primary));
+}
+
+.footer {
+  text-align: center;
+  padding-top: 3rem;
+  border-top: 1px solid hsl(var(--hero-foreground) / 0.1);
+}
+
+.copyright {
+  font-size: 0.875rem;
+  color: hsl(var(--hero-foreground) / 0.4);
+}
